@@ -1,0 +1,63 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 24px;
+    background-color: antiquewhite;
+}
+
+.newspaper {
+    font-size: 16px;
+    font-family: 'Open Sans', sans-serif;
+    border: 2px solid black;
+    margin: 20px 10px;
+    padding: 20px 10px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+    background-color: white;
+    border-radius: 10px;
+}
+
+
+.headline {
+    font-size: 2em;
+    font-weight: 700;
+    margin: 10px 10px 5px 10px;
+}
+
+.sub-headline {
+    font-weight: 100;
+    font-size: 1.5em;
+    font-style: italic;
+    margin: 20px 10px;
+}
+
+
+.date {
+    text-align: center;
+    margin: 10px;
+}
+
+.author {
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 10px 10px 5px 30px;
+}
+
+.text {
+    text-indent: 20px;
+    line-height: 2em;
+}
+
+.name {
+    font-size: 2rem;
+    font-family: 'Times New Roman', serif;
+    text-align: center;
+    text-transform: uppercase;
+    
+}
+
+.text::first-letter {
+    font-weight: 700;
+    font-size: 2em;
+}
